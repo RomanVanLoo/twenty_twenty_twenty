@@ -92,6 +92,7 @@ final class EyeStrainController: NSObject, NSApplicationDelegate, UNUserNotifica
 
     @objc private func screenUnlockedHandler() {
         screenLocked = false
+        elapsed = 0
         refreshMenu()
     }
 
@@ -102,6 +103,7 @@ final class EyeStrainController: NSObject, NSApplicationDelegate, UNUserNotifica
 
     @objc private func screensWoke() {
         screenAsleep = false
+        elapsed = 0
         refreshMenu()
     }
 
@@ -112,6 +114,7 @@ final class EyeStrainController: NSObject, NSApplicationDelegate, UNUserNotifica
 
     @objc private func systemWoke() {
         screenAsleep = false
+        elapsed = 0
         refreshMenu()
     }
 
